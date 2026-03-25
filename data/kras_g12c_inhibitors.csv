@@ -1,0 +1,5 @@
+compound_name,smiles,pic50,docking_score
+sotorasib,CC(=O)Nc1ccc(F)cc1C(=O)NCCN2CCOCC2c3ccc(Cl)cc3,9.74,-8.2
+adagrasib,CN1CCC[C@@H]1COc2ncc(Cl)nc2N3CCCC3c4ccc(F)cc4,9.20,-7.8
+divarasib,CC(F)(F)c1ccc(-c2cc3cc(F)ccc3n2-c2ccc(Cl)cc2)cc1,11.54,-10.1
+olomorasib,CN1CCN(CC1)c2ccc(F)cc2S(=O)(=O)Nc3ccc(Cl)cc3,9.21,-8.0
