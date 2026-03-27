@@ -71,6 +71,16 @@ ligand-efficiency/
 
 ---
 
+## Key Concepts
+- **Ligand Efficiency (LE)**: `LE = pIC50 * 1.37 / HAC` normalizes potency by molecular size (kcal/mol per heavy atom); LE > 0.3 is the lead quality threshold
+- **Lipophilic Ligand Efficiency (LLE)**: `LLE = pIC50 - LogP` measures selectivity not driven by lipophilicity; LLE > 5 is desirable
+- **BEI and SEI metrics**: Binding Efficiency Index (pIC50/MW*1000) and Surface Efficiency Index (pIC50/TPSA*100) provide complementary size-normalized views
+- **Docking score proxy**: Synthetic docking scores (`-Tanimoto * 10`) simulate AutoDock Vina output for correlation analysis without actual docking software
+- **Pearson correlation**: `scipy` or numpy Pearson r between docking score and pIC50 quantifies the scoring function's predictive value
+- **Bubble scatter visualization**: Marker size encodes a third variable (LE) on the docking score vs pIC50 scatter plot
+
+---
+
 ## 3. Input Format
 
 New seed CSV with docking scores added:
